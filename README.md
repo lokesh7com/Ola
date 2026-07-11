@@ -223,21 +223,6 @@ OLA-PowerBI-Dashboard/
 
 ---
 
-# 🚀 How to Use
-
-1. Download or clone the repository.
-
-```bash
-git clone https://github.com/yourusername/OLA-PowerBI-Dashboard.git
-```
-
-2. Open the `.pbix` file using **Power BI Desktop**.
-
-3. Refresh the data if required.
-
-4. Interact with slicers and visuals to explore insights.
-
----
 
 # 📌 Future Improvements
 

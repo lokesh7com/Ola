@@ -242,5 +242,4 @@ OLA-PowerBI-Dashboard/
 | Data Analyst
 
 ---
-
 ## ⭐ If you found this project helpful, don't forget to Star the repository!
